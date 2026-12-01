@@ -194,6 +194,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 |  |
 | ------- |
 | [0183-customers-who-never-order](https://github.com/mansi2206/leetcode-solutions/tree/master/0183-customers-who-never-order) |
+| [0196-delete-duplicate-emails](https://github.com/mansi2206/leetcode-solutions/tree/master/0196-delete-duplicate-emails) |
 | [0584-find-customer-referee](https://github.com/mansi2206/leetcode-solutions/tree/master/0584-find-customer-referee) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/mansi2206/leetcode-solutions/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/mansi2206/leetcode-solutions/tree/master/1683-invalid-tweets) |
