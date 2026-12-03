@@ -1,9 +1,8 @@
 class Solution {
 public:
     string removeDuplicateLetters(string s) {
-
         vector<int> cnt(26, 0);
-        vector<bool> visit(26, false);
+        vector<bool> visited(26, false);
         stack<char> st;
 
         for (char c : s) {
@@ -13,16 +12,16 @@ public:
         for (char c : s) {
             cnt[c - 'a']--;
 
-            if (visit[c - 'a']) {
+            if (visited[c - 'a']) {
                 continue;
             }
-
             while (!st.empty() && st.top() > c && cnt[st.top() - 'a'] > 0) {
-                visit[st.top() - 'a'] = false;
+
+                visited[st.top() - 'a'] = false;
                 st.pop();
             }
             st.push(c);
-            visit[c - 'a'] = true;
+            visited[c - 'a'] = true;
         }
 
         string ans = "";
@@ -31,7 +30,9 @@ public:
             ans += st.top();
             st.pop();
         }
+
         reverse(ans.begin(), ans.end());
+
         return ans;
     }
 };
