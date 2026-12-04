@@ -35,6 +35,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0387-first-unique-character-in-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/mansi2206/leetcode-solutions/tree/master/0394-decode-string) |
 | [0504-base-7](https://github.com/mansi2206/leetcode-solutions/tree/master/0504-base-7) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/mansi2206/leetcode-solutions/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0844-backspace-string-compare](https://github.com/mansi2206/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/mansi2206/leetcode-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mansi2206/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
