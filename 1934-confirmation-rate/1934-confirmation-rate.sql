@@ -1,15 +1,11 @@
-SELECT 
-    s.user_id,
-    IFNULL(ROUND(
-        SUM(CASE 
-            WHEN c.action = 'confirmed' THEN 1
-            ELSE 0
-        END) 
-        / COUNT(c.action), 2
-    ), 0) AS confirmation_rate
+# Write your MySQL query statement below
+select s.user_id, 
+ ifnull(round(sum(case 
+            when c.action = 'confirmed' then 1 
+            else 0 
+            END) /  count(c.action) , 2), 0) as confirmation_rate 
 
-FROM Signups s
-LEFT JOIN Confirmations c
-ON s.user_id = c.user_id
-
-GROUP BY s.user_id;
+from Signups as s
+left join Confirmations as c
+on s.user_id = c.user_id
+group by s.user_id
