@@ -34,6 +34,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0316-remove-duplicate-letters](https://github.com/mansi2206/leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [0387-first-unique-character-in-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/mansi2206/leetcode-solutions/tree/master/0394-decode-string) |
+| [0504-base-7](https://github.com/mansi2206/leetcode-solutions/tree/master/0504-base-7) |
 | [0844-backspace-string-compare](https://github.com/mansi2206/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/mansi2206/leetcode-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mansi2206/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -118,6 +119,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0231-power-of-two](https://github.com/mansi2206/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/mansi2206/leetcode-solutions/tree/master/0258-add-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0504-base-7](https://github.com/mansi2206/leetcode-solutions/tree/master/0504-base-7) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mansi2206/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mansi2206/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1837-sum-of-digits-in-base-k](https://github.com/mansi2206/leetcode-solutions/tree/master/1837-sum-of-digits-in-base-k) |
