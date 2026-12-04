@@ -1,3 +1,4 @@
+// my code 
 // class Solution {
 // public:
 //     string convertToBase7(int num) {
@@ -23,6 +24,7 @@
 //     }
 // };
 
+ // ai code
 class Solution {
 public:
     string convertToBase7(int num) {
