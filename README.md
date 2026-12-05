@@ -58,6 +58,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/mansi2206/leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3174-clear-digits](https://github.com/mansi2206/leetcode-solutions/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mansi2206/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
 | ------- |
@@ -265,6 +266,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/mansi2206/leetcode-solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/mansi2206/leetcode-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/mansi2206/leetcode-solutions/tree/master/3174-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mansi2206/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
@@ -280,6 +282,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [3360-stone-removal-game](https://github.com/mansi2206/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mansi2206/leetcode-solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mansi2206/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
