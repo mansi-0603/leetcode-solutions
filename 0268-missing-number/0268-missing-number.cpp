@@ -1,14 +1,15 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        int n = nums.size();
-        int curr_arr_sum = 0;
-        int total_sum = n*(n + 1) / 2;
+        // i represents the expected numbers, nums[i] represents actual numbers,
+        // and ans = n accounts for the last expected number.
 
-        for (int x : nums) {
-            curr_arr_sum += x;
+        int n = nums.size();
+
+        for (int i = 0; i < nums.size(); i++) {
+            n ^= i ^ nums[i];
         }
 
-        return total_sum - curr_arr_sum;
+        return n;
     }
 };
