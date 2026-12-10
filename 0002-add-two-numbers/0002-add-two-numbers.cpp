@@ -11,11 +11,9 @@
 class Solution {
 public:
     ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
-        // ek starting point issey pta chlta h
-        ListNode* dummy = new ListNode();
-        // curr node ki position track krta h kiske aage add krna h list ye
-        // issey pta chlega
-        ListNode* temp = dummy;
+        ListNode* dmy = new ListNode();
+        ListNode* temp = dmy;
+
         int carry = 0;
         while (l1 != NULL || l2 != NULL || carry != 0) {
             int sum = 0;
@@ -27,19 +25,13 @@ public:
                 sum += l2->val;
                 l2 = l2->next;
             }
-
-            // carry add kro
-            sum += carry;
-            // carry handle kro if 2 dgt h toh
+            sum += carry % 10;
             carry = sum / 10;
 
-            // new node banao or sum(unit place) add kro
-            ListNode* node = new ListNode(sum % 10);
-
-            // dummy node se link kro
-            temp->next = node;
-            temp = temp->next;
+            ListNode* newNode = new ListNode(sum % 10);
+            temp -> next = newNode;
+            temp = temp -> next;
         }
-        return dummy->next;
+        return dmy -> next;
     }
 };
