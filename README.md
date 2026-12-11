@@ -63,6 +63,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [3174-clear-digits](https://github.com/mansi2206/leetcode-solutions/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mansi2206/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/mansi2206/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0876-middle-of-the-linked-list](https://github.com/mansi2206/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mansi2206/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mansi2206/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3983-subsequence-after-one-replacement](https://github.com/mansi2206/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
