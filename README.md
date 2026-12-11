@@ -224,6 +224,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 ## Database
 |  |
 | ------- |
+| [0178-rank-scores](https://github.com/mansi2206/leetcode-solutions/tree/master/0178-rank-scores) |
 | [0183-customers-who-never-order](https://github.com/mansi2206/leetcode-solutions/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/mansi2206/leetcode-solutions/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/mansi2206/leetcode-solutions/tree/master/0511-game-play-analysis-i) |
