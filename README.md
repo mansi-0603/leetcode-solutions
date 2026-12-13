@@ -53,6 +53,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mansi2206/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/mansi2206/leetcode-solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/mansi2206/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mansi2206/leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mansi2206/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mansi2206/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
