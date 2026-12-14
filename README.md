@@ -179,6 +179,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/mansi2206/leetcode-solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mansi2206/leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mansi2206/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mansi2206/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mansi2206/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -199,6 +200,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0566-reshape-the-matrix](https://github.com/mansi2206/leetcode-solutions/tree/master/0566-reshape-the-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/mansi2206/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/mansi2206/leetcode-solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mansi2206/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Search
 |  |
 | ------- |
@@ -368,6 +370,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mansi2206/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mansi2206/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Prefix Sum
 |  |
 | ------- |
