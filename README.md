@@ -155,6 +155,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0074-search-a-2d-matrix](https://github.com/mansi2206/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/mansi2206/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/mansi2206/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/mansi2206/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/mansi2206/leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -260,6 +261,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/mansi2206/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
