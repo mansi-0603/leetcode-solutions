@@ -12,27 +12,24 @@ class Solution {
 public:
     ListNode* oddEvenList(ListNode* head) {
 
-        // handle edge cases
-        if(head == NULL || head -> next == NULL){
+        if (head == NULL || head->next == NULL) {
             return head;
         }
 
-        ListNode* oddH = head;
+        ListNode* oH = head;
+        ListNode* eH = head->next;
         ListNode* evenH = head->next;
-        ListNode* evenHead = head->next;
 
-        
-        while (oddH->next != NULL && evenH->next != NULL) {
-            oddH->next = evenH->next;
-            oddH = oddH->next;
+        while (eH != NULL && eH->next != NULL) {
+            oH->next = eH->next;
+            oH = oH->next;
 
-            evenH->next = oddH->next;
-            evenH = evenH->next;
+            eH->next = oH->next;
+            eH = eH->next;
         }
-        // iss loop ke baad 2 list banegi ek even ek odd now ab que bol rha h  ki phle odd fir even hona chahiye humara reordered list so ab evenH toh last node ko point krega toh uske head ko hume starting mei hie preserve krna padega using evenHead and then connect odd with evenHead which will form our new reordered list.
 
-        oddH->next = evenHead;
+        oH->next = evenH;
 
-            return head;
+        return head;
     }
 };
