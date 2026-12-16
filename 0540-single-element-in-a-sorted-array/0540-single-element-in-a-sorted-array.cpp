@@ -1,19 +1,11 @@
-// using hashmap
-
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
-        unordered_map<int, int> sig;
+        int ans = 0;
 
-        for (int i = 0; i < nums.size(); i++) {
-            sig[nums[i]]++;
+        for (int x : nums) {
+            ans ^= x;
         }
-
-        for(auto it: sig){
-            if(it.second == 1){
-                return it.first;
-            }
-        }
-        return -1;
+        return ans;
     }
 };
