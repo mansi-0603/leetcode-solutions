@@ -1,32 +1,19 @@
 class Solution {
 public:
     bool isValid(string s) {
-        stack<int> st;
+        stack<char> st;
 
-        for (char ch : s) {
-            // for opening bracket
-            if (ch == '(' || ch == '[' || ch == '{') {
-                st.push(ch);
+        for (int i = 0; i < s.size(); i++) {
+            if (st.empty() || s[i] == '(' || s[i] == '[' || s[i] == '{') {
+                st.push(s[i]);
+            } else if (s[i] == ')' && st.top() == '(' ||
+                       s[i] == ']' && st.top() == '[' ||
+                       s[i] == '}' && st.top() == '{') {
+                st.pop();
             } else {
-                // for closing brakcet
-
-                // phle stack check kro - empty toh false
-                if (st.empty())
-                    return false;
-
-                // if not empty then check kro match opening bracket ka
-                if (st.top() == '(' && ch == ')' ||
-                    st.top() == '[' && ch == ']' ||
-                    st.top() == '{' && ch == '}') {
-
-                    // match found
-                    st.pop();
-                } else {
-                    // match not found
-                    return false;
-                }
+                st.push(s[i]);
             }
         }
-        return st.empty() ? 1 : 0;
+        return st.empty() ? true : false;
     }
 };
