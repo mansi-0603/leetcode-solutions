@@ -194,6 +194,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/mansi2206/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/mansi2206/leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mansi2206/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mansi2206/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/mansi2206/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/mansi2206/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 ## Matrix
@@ -365,6 +366,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mansi2206/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Queue
 |  |
 | ------- |
