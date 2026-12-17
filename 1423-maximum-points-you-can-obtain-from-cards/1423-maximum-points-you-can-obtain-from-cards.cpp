@@ -17,11 +17,13 @@ public:
         maxS = lS;
 
         for (int i = 0; i <= k - 1; i++) {
+            // leftSum ko piche krte chlo
             lS -= cardPoints[k - 1 - i];
+            // right sum ko aage krte rho
             rS += cardPoints[n - 1 - i];
 
             sum = rS + lS;
-
+            // maximum nikalo ab or compare kro maximum.
             maxS = max(maxS, sum);
         }
 
