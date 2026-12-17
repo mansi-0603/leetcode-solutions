@@ -16,7 +16,7 @@ public:
 
         ListNode* prev = NULL;
         if (head == NULL || head->next == NULL) {
-            return prev;
+            return NULL;
         }
         while (fast != NULL && fast->next != NULL) {
             fast = fast->next->next;
