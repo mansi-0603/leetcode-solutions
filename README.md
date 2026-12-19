@@ -120,6 +120,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0287-find-the-duplicate-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/mansi2206/leetcode-solutions/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0844-backspace-string-compare](https://github.com/mansi2206/leetcode-solutions/tree/master/0844-backspace-string-compare) |
+| [0845-longest-mountain-in-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0876-middle-of-the-linked-list](https://github.com/mansi2206/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mansi2206/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mansi2206/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -172,6 +173,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0628-maximum-product-of-three-numbers](https://github.com/mansi2206/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/mansi2206/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/mansi2206/leetcode-solutions/tree/master/0704-binary-search) |
+| [0845-longest-mountain-in-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1202-smallest-string-with-swaps](https://github.com/mansi2206/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/mansi2206/leetcode-solutions/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
@@ -370,6 +372,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 ## Enumeration
 |  |
 | ------- |
+| [0845-longest-mountain-in-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mansi2206/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Queue
@@ -382,6 +385,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 ## Dynamic Programming
 |  |
 | ------- |
+| [0845-longest-mountain-in-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mansi2206/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mansi2206/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mansi2206/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
