@@ -23,6 +23,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [2085-count-common-words-with-one-occurrence](https://github.com/mansi2206/leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2262-total-appeal-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2465-number-of-distinct-averages](https://github.com/mansi2206/leetcode-solutions/tree/master/2465-number-of-distinct-averages) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mansi2206/leetcode-solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/mansi2206/leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
@@ -79,6 +80,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0628-maximum-product-of-three-numbers](https://github.com/mansi2206/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/mansi2206/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2465-number-of-distinct-averages](https://github.com/mansi2206/leetcode-solutions/tree/master/2465-number-of-distinct-averages) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mansi2206/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
@@ -129,6 +131,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mansi2206/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mansi2206/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mansi2206/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2465-number-of-distinct-averages](https://github.com/mansi2206/leetcode-solutions/tree/master/2465-number-of-distinct-averages) |
 | [3983-subsequence-after-one-replacement](https://github.com/mansi2206/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -200,6 +203,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [2149-rearrange-array-elements-by-sign](https://github.com/mansi2206/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2465-number-of-distinct-averages](https://github.com/mansi2206/leetcode-solutions/tree/master/2465-number-of-distinct-averages) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mansi2206/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
