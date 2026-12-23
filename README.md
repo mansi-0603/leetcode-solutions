@@ -113,6 +113,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mansi2206/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mansi2206/leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/mansi2206/leetcode-solutions/tree/master/0141-linked-list-cycle) |
@@ -156,6 +157,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mansi2206/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/mansi2206/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
@@ -240,6 +242,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mansi2206/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0316-remove-duplicate-letters](https://github.com/mansi2206/leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mansi2206/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/mansi2206/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
