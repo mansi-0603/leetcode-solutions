@@ -131,6 +131,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mansi2206/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mansi2206/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mansi2206/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2465-number-of-distinct-averages](https://github.com/mansi2206/leetcode-solutions/tree/master/2465-number-of-distinct-averages) |
 | [3983-subsequence-after-one-replacement](https://github.com/mansi2206/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
@@ -202,6 +203,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mansi2206/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mansi2206/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2465-number-of-distinct-averages](https://github.com/mansi2206/leetcode-solutions/tree/master/2465-number-of-distinct-averages) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
