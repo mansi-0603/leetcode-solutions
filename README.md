@@ -145,6 +145,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0231-power-of-two](https://github.com/mansi2206/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/mansi2206/leetcode-solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/mansi2206/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0504-base-7](https://github.com/mansi2206/leetcode-solutions/tree/master/0504-base-7) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mansi2206/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -455,4 +456,8 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mansi2206/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mansi2206/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
