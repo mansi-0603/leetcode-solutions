@@ -135,6 +135,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [2149-rearrange-array-elements-by-sign](https://github.com/mansi2206/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2465-number-of-distinct-averages](https://github.com/mansi2206/leetcode-solutions/tree/master/2465-number-of-distinct-averages) |
+| [2903-find-indices-with-index-and-value-difference-i](https://github.com/mansi2206/leetcode-solutions/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [3983-subsequence-after-one-replacement](https://github.com/mansi2206/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -211,6 +212,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [2465-number-of-distinct-averages](https://github.com/mansi2206/leetcode-solutions/tree/master/2465-number-of-distinct-averages) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2903-find-indices-with-index-and-value-difference-i](https://github.com/mansi2206/leetcode-solutions/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mansi2206/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mansi2206/leetcode-solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/mansi2206/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
