@@ -224,6 +224,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mansi2206/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/mansi2206/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/mansi2206/leetcode-solutions/tree/master/3895-count-digit-appearances) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mansi2206/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
@@ -422,6 +423,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mansi2206/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mansi2206/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mansi2206/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mansi2206/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Number Theory
 |  |
 | ------- |
