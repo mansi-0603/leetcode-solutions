@@ -21,6 +21,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1202-smallest-string-with-swaps](https://github.com/mansi2206/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/mansi2206/leetcode-solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mansi2206/leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2262-total-appeal-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -60,6 +61,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/mansi2206/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mansi2206/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mansi2206/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mansi2206/leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mansi2206/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -209,6 +211,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mansi2206/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/mansi2206/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mansi2206/leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mansi2206/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -388,6 +391,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0347-top-k-frequent-elements](https://github.com/mansi2206/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/mansi2206/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/mansi2206/leetcode-solutions/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mansi2206/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mansi2206/leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Heap (Priority Queue)
 |  |
