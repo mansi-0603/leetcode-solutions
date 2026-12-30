@@ -252,6 +252,7 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/mansi2206/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/mansi2206/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/mansi2206/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/mansi2206/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/mansi2206/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/mansi2206/leetcode-solutions/tree/master/0704-binary-search) |
@@ -482,4 +483,8 @@ A structured collection of Data Structures &amp; Algorithms solutions in C++, or
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/mansi2206/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mansi2206/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
