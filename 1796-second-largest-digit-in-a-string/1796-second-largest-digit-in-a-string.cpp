@@ -1,7 +1,7 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        int larg = INT_MIN;
+        int larg = -1;
         int ans = -1;
         for (char c : s) {
             if (isdigit(c)) {
@@ -14,6 +14,6 @@ public:
                 }
             }
         }
-        return ans == INT_MIN ? -1 : ans;
+        return ans;
     }
 };
